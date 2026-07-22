@@ -17,7 +17,7 @@ real-time SLAM mapping and a PyQt5 HMI interface for manual control.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/diff-drive-slam-ros2.git
+git clone https://github.com/natashaa224/diff-drive-slam-ros2.git
 ```
 
 ### 2. Build
