@@ -61,13 +61,21 @@ ros2 run diff_drive_robot hmi
 ## Project Structure
 diff_drive_robot/
 ├── urdf/
+
 │ └── robot.urdf.xacro # Robot model
+
 ├── launch/
+
 │ ├── display.launch.py # RViz only
+
 │ └── robot_slam.launch.py # Full simulation
+
 ├── worlds/
+
 │ └── empty_world.sdf # Gazebo world
+
 └── diff_drive_robot/
+
 └── hmi.py # PyQt5 HMI controller
 
 ## Future Work
